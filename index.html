@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ignacio Mansilla — lo que estuve haciendo</title>
+<meta name="description" content="Sistemas que diseñé, construí y opero: la plataforma del Campamento Andino Sayhueque, SARS para la UNLa y herramientas para una empresa de distribución.">
+<style>
+:root{--papel:#f6f3ec;--tinta:#1e1d1a;--gris:#6b675f;--linea:#ddd7ca;--acento:#a3471f;--tarjeta:#fffdf8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.55 ui-serif,Georgia,"Times New Roman",serif}
+body.en [lang=es],body:not(.en) [lang=en]{display:none}
+.hoja{max-width:1120px;margin:0 auto;padding:28px 20px 80px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--linea);padding-bottom:18px}
+h1{font-size:30px;line-height:1.1;margin:0;letter-spacing:-.01em}
+.oficio{color:var(--gris);font:500 15px/1.4 ui-sans-serif,system-ui,sans-serif;margin-top:6px}
+nav{display:flex;gap:14px;flex-wrap:wrap;font:500 14px ui-sans-serif,system-ui,sans-serif}
+a{color:var(--acento);text-underline-offset:3px}
+button.idioma{font:600 13px ui-sans-serif,system-ui,sans-serif;background:none;border:1px solid var(--linea);border-radius:999px;padding:4px 12px;cursor:pointer;color:var(--tinta)}
+.aviso{font:14px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--gris);margin:14px 0 0}
+section{margin-top:56px}
+h2{font-size:24px;margin:0 0 4px}
+.cuando{font:500 13px ui-sans-serif,system-ui,sans-serif;color:var(--gris);text-transform:uppercase;letter-spacing:.06em}
+.intro{max-width:68ch;margin:12px 0 0}
+.cifras{display:flex;flex-wrap:wrap;gap:10px 28px;margin:20px 0 0;padding:0;list-style:none;font:14px ui-sans-serif,system-ui,sans-serif;color:var(--gris)}
+.cifras b{display:block;font:700 26px ui-serif,Georgia,serif;color:var(--tinta)}
+.stack{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--gris);margin-top:14px}
+ul.puntos{max-width:72ch;padding-left:1.1em;margin:16px 0 0}
+ul.puntos li{margin:.35em 0}
+.galeria{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:26px}
+.celus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+figure{margin:0;min-width:0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:6px;background:var(--tarjeta)}
+.galeria img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.celus img{aspect-ratio:9/19.5;object-fit:cover;object-position:top;border-radius:14px}
+figcaption{font:13.5px/1.45 ui-sans-serif,system-ui,sans-serif;color:var(--gris);margin-top:8px}
+.videos{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:24px}
+video{display:block;width:100%;border:1px solid var(--linea);border-radius:6px;background:#eae6dc}
+.enlace{display:inline-block;margin-top:14px;font:600 14px ui-sans-serif,system-ui,sans-serif}
+footer{margin-top:64px;border-top:1px solid var(--linea);padding-top:16px;font:13px ui-sans-serif,system-ui,sans-serif;color:var(--gris)}
+@media (min-width:720px){.galeria,.videos{grid-template-columns:repeat(2,minmax(0,1fr))}.celus{grid-template-columns:repeat(6,minmax(0,1fr))}h1{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="hoja">
+<header>
+  <div>
+    <h1>Ignacio Mansilla</h1>
+    <div class="oficio"><span lang="es">Desarrollador full stack · Java, Go, React, PostgreSQL</span><span lang="en">Full stack developer · Java, Go, React, PostgreSQL</span></div>
+  </div>
+  <nav>
+    <a href="https://github.com/igmansilla">GitHub</a>
+    <a href="https://linkedin.com/in/ignacio-mansilla">LinkedIn</a>
+    <button class="idioma" type="button" onclick="cambiar()"><span lang="es">English</span><span lang="en">Castellano</span></button>
+  </nav>
+</header>
+<p class="aviso"><span lang="es">Lo que estuve haciendo en 2025 y 2026. Todas las pantallas son de copias de prueba con datos inventados.</span><span lang="en">What I've been building in 2025–2026. Every screen comes from a test copy with made-up data.</span></p>
+
+<section>
+  <div class="cuando"><span lang="es">Sep 2025 – hoy · proyecto propio, en uso real</span><span lang="en">Sep 2025 – present · own project, in production</span></div>
+  <h2><span lang="es">Plataforma del Campamento Andino Sayhueque</span><span lang="en">Campamento Andino Sayhueque platform</span></h2>
+  <p class="intro"><span lang="es">Una asociación civil de Turdera que acampa cada verano en Bariloche. La diseñé, la construí y la opero yo: lleva inscripciones, cuotas y tesorería, la compra del campamento, menús, logística, documentación de menores, eventos y rifas, para dirigentes, acampantes, familias y la Base. Cada sistema tiene su propia identidad visual y está pensado primero para el celular.</span><span lang="en">A non-profit from Turdera (Buenos Aires) that camps every summer in Bariloche. I designed, built and run it: enrolment, fees and treasury, the camp's purchasing, menus, logistics, documents for minors, events and raffles, for leaders, campers, families and staff. Every system has its own visual identity and is designed mobile-first.</span></p>
+  <ul class="cifras">
+    <li><b>80+</b><span lang="es">sistemas</span><span lang="en">systems</span></li>
+    <li><b>4.000+</b>commits</li>
+    <li><b>~900</b><span lang="es">suites de pruebas</span><span lang="en">test suites</span></li>
+  </ul>
+  <ul class="puntos">
+    <li><span lang="es">Monolito modular en Go: cada sistema con su repo y su servicio, sobre una sola PostgreSQL donde cada tabla tiene un único dueño, garantizado con permisos de base.</span><span lang="en">Modular monolith in Go: each system with its own repo and service, on one PostgreSQL where every table has a single owner, enforced with database roles.</span></li>
+    <li><span lang="es">Lo común escrito una sola vez: entrada y sesión, migraciones numeradas, auditoría por fila con disparadores, plata en centavos.</span><span lang="en">Shared pieces written once: entry proxy and sessions, numbered migrations, trigger-based row audit, money in cents.</span></li>
+    <li><span lang="es">Cada prueba levanta su propia base; recorridos de Playwright a 390 px y en la compu, y guardias de arquitectura que corren cada noche.</span><span lang="en">Each test gets its own database; Playwright journeys at 390 px and desktop, and architecture guards running nightly.</span></li>
+    <li><span lang="es">Un asistente con IA (agente sobre la API de Claude) que contesta por WhatsApp y en la app, según el cargo de quien pregunta.</span><span lang="en">An AI assistant (an agent on the Claude API) answering over WhatsApp and in the app, scoped to the asker's role.</span></li>
+  </ul>
+  <div class="stack">Go · React · TypeScript · TanStack · PostgreSQL · Playwright · systemd · Cloudflare Tunnel · three.js</div>
+  <div class="galeria">
+<figure><a href="img/compu-01-el-cas.webp" target="_blank"><img src="img/compu-01-el-cas.webp" alt="La pared del bulín: cada departamento es un objeto, y se entra tocándolo." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">La pared del bulín: cada departamento es un objeto, y se entra tocándolo.</span><span lang="en">The clubhouse wall: each department is an object you tap to enter.</span></figcaption></figure>
+<figure><a href="img/compu-02-calendario.webp" target="_blank"><img src="img/compu-02-calendario.webp" alt="El almanaque del año: reuniones, salidas y cumpleaños de cada grupo." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">El almanaque del año: reuniones, salidas y cumpleaños de cada grupo.</span><span lang="en">The year's calendar: meetings, outings and birthdays for each group.</span></figcaption></figure>
+<figure><a href="img/compu-10-la-compra.webp" target="_blank"><img src="img/compu-10-la-compra.webp" alt="La compra del campamento: relevar precios, elegir lo más barato, repartir entre comercios y comprar." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">La compra del campamento: relevar precios, elegir lo más barato, repartir entre comercios y comprar.</span><span lang="en">The camp's big shop: survey prices, pick the cheapest, split across stores and buy.</span></figcaption></figure>
+<figure><a href="img/compu-03-gastos.webp" target="_blank"><img src="img/compu-03-gastos.webp" alt="Los sobres de plata de cada compra: cuánto se dio, cuánto volvió y qué tickets faltan." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">Los sobres de plata de cada compra: cuánto se dio, cuánto volvió y qué tickets faltan.</span><span lang="en">Cash envelopes per purchase: given, returned and missing receipts.</span></figcaption></figure>
+<figure><a href="img/compu-05-difusion.webp" target="_blank"><img src="img/compu-05-difusion.webp" alt="Los colegios de la zona en el mapa, por distancia, para salir a contar qué es el CAS." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">Los colegios de la zona en el mapa, por distancia, para salir a contar qué es el CAS.</span><span lang="en">Nearby schools on a map, by distance, to plan outreach visits.</span></figcaption></figure>
+<figure><a href="img/compu-07-mapa-sac.webp" target="_blank"><img src="img/compu-07-mapa-sac.webp" alt="El camping dibujado como mapa: entrada, base, fogón y baños." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">El camping dibujado como mapa: entrada, base, fogón y baños.</span><span lang="en">The campsite drawn as a map: entrance, base, campfire and toilets.</span></figcaption></figure>
+<figure><a href="img/compu-04-fogon.webp" target="_blank"><img src="img/compu-04-fogon.webp" alt="El guion del fogón con su planta: dónde se sienta cada grupo y qué sigue." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">El guion del fogón con su planta: dónde se sienta cada grupo y qué sigue.</span><span lang="en">The campfire script with its seating plan and running order.</span></figcaption></figure>
+<figure><a href="img/compu-06-prestamos.webp" target="_blank"><img src="img/compu-06-prestamos.webp" alt="El equipo que se presta: prestar, devolver, arreglar y saber quién tiene qué." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">El equipo que se presta: prestar, devolver, arreglar y saber quién tiene qué.</span><span lang="en">Gear lending: lend, return, repair and who has what.</span></figcaption></figure>
+<figure><a href="img/compu-08-pizza-libre.webp" target="_blank"><img src="img/compu-08-pizza-libre.webp" alt="Noche de pizza libre: cada uno se cuelga su chaleco y ve sólo su puesto." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">Noche de pizza libre: cada uno se cuelga su chaleco y ve sólo su puesto.</span><span lang="en">Pizza night: each volunteer picks a vest and sees only their station.</span></figcaption></figure>
+<figure><a href="img/compu-09-casilistas.webp" target="_blank"><img src="img/compu-09-casilistas.webp" alt="La venta de prepizzas: lo que falta, los pedidos, el día y el reparto." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">La venta de prepizzas: lo que falta, los pedidos, el día y el reparto.</span><span lang="en">A fundraising sale: checklist, orders, the day and delivery.</span></figcaption></figure>
+<figure><a href="img/compu-11-heidi.webp" target="_blank"><img src="img/compu-11-heidi.webp" alt="El menú de la noche: cada acampante elige su plato, mesa por mesa." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">El menú de la noche: cada acampante elige su plato, mesa por mesa.</span><span lang="en">Dinner menu: each camper picks a dish, table by table.</span></figcaption></figure>
+<figure><a href="img/compu-12-legales.webp" target="_blank"><img src="img/compu-12-legales.webp" alt="Los papeles de la asociación, de a una pregunta por vez." loading="lazy" width="1600" height="1000"></a><figcaption><span lang="es">Los papeles de la asociación, de a una pregunta por vez.</span><span lang="en">The association's legal paperwork, one question at a time.</span></figcaption></figure>
+  </div>
+  <div class="celus">
+<figure><img src="img/celular-01-grupo.webp" alt="La cartelera del grupo" loading="lazy" width="640" height="1390"><figcaption><span lang="es">La cartelera del grupo</span><span lang="en">The group's board</span></figcaption></figure>
+<figure><img src="img/celular-02-libro.webp" alt="El libro de tesorería" loading="lazy" width="640" height="1390"><figcaption><span lang="es">El libro de tesorería</span><span lang="en">The treasury ledger</span></figcaption></figure>
+<figure><img src="img/celular-03-difusion.webp" alt="Contar una visita a un colegio" loading="lazy" width="640" height="1390"><figcaption><span lang="es">Contar una visita a un colegio</span><span lang="en">Logging a school visit</span></figcaption></figure>
+<figure><img src="img/celular-04-carpas.webp" alt="Revisar una carpa" loading="lazy" width="640" height="1390"><figcaption><span lang="es">Revisar una carpa</span><span lang="en">Checking a tent</span></figcaption></figure>
+<figure><img src="img/celular-05-tortas-fritas.webp" alt="Los puestos que vienen" loading="lazy" width="640" height="1390"><figcaption><span lang="es">Los puestos que vienen</span><span lang="en">Upcoming stalls</span></figcaption></figure>
+<figure><img src="img/celular-06-frescos.webp" alt="Lo fresco, día por día" loading="lazy" width="640" height="1390"><figcaption><span lang="es">Lo fresco, día por día</span><span lang="en">Fresh food, day by day</span></figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="cuando"><span lang="es">May – oct 2026 · Universidad Nacional de Lanús</span><span lang="en">May – Oct 2026 · Universidad Nacional de Lanús</span></div>
+  <h2><span lang="es">SARS: servicios técnicos a terceros</span><span lang="en">SARS: third-party technical services</span></h2>
+  <p class="intro"><span lang="es">El sistema con el que un departamento de la universidad gestiona los servicios que presta a empresas y organismos, de punta a punta.</span><span lang="en">The system a university department uses to manage, end to end, the services it provides to companies and public bodies.</span></p>
+  <ul class="puntos">
+    <li><span lang="es">Sigue cada servicio del presupuesto a la validación, la orden de trabajo firmada, la factura y la contabilidad, con PDFs y mails que genera el sistema y permisos por rol.</span><span lang="en">Follows each service from quote to approval, signed work order, invoice and accounting, with system-generated PDFs and emails and role-based access.</span></li>
+    <li><span lang="es">Primero una versión que anduviera para relevar el circuito con los usuarios; después la reescribí con arquitectura hexagonal y DDD, un módulo por contexto (documentos, organización, normativa, presupuesto, trabajo, facturación, contabilidad).</span><span lang="en">First a working version to map the process with its users; then I rewrote it with hexagonal architecture and DDD, one module per bounded context (documents, organization, regulations, budget, work, invoicing, accounting).</span></li>
+    <li><span lang="es">Tutoriales como código: guiones versionados que Playwright corre contra la app real y que producen videos con locución. Si la interfaz cambia y el guion no, la verificación falla antes del push.</span><span lang="en">Tutorials as code: versioned scripts that Playwright runs against the real app to produce narrated videos. If the UI changes and the script doesn't, verification fails before the push.</span></li>
+  </ul>
+  <div class="stack">Java 25 · Spring Boot · React · Vite · PostgreSQL · Docker · Playwright</div>
+</section>
+
+<section>
+  <div class="cuando"><span lang="es">Jul 2026 – hoy · a medida</span><span lang="en">Jul 2026 – present · custom work</span></div>
+  <h2><span lang="es">Control financiero para una empresa de distribución</span><span lang="en">Financial control for a distribution company</span></h2>
+  <p class="intro"><span lang="es">Herramientas para el área de administración. Corren en el navegador, sin servidor: los archivos de la empresa no salen de la máquina. Los videos los hice para explicarle a la gente cómo calcula cada una, con un ejemplo inventado.</span><span lang="en">Tools for the administration team. They run in the browser, with no server: the company's files never leave the machine. I made these videos to explain to staff how each one calculates, using a made-up example.</span></p>
+  <ul class="puntos">
+    <li><span lang="es"><b>Auditoría de fiados</b>: cruza la planilla de deudores, el maestro de clientes y el reporte de ventas de SAP (más de 580.000 filas en unos 8 segundos) y liquida los intereses por fletero en PDF y Excel.</span><span lang="en"><b>Credit audit</b>: cross-checks the debtors sheet, the customer master and the SAP sales report (580,000+ rows in about 8 seconds) and computes interest per delivery driver as PDF and Excel.</span></li>
+    <li><span lang="es"><b>Control de giro e intereses</b>: el control semanal del límite de crédito de cada fletero y la liquidación mensual de intereses por exceso, leyendo los exportes de SAP de una carpeta compartida.</span><span lang="en"><b>Credit-limit and interest control</b>: weekly credit-limit check per driver and monthly interest on overruns, reading SAP exports from a shared folder.</span></li>
+    <li><span lang="es"><b>Extractor de planillas</b>: pasa fotos de planillas en papel a Excel con la API de Gemini.</span><span lang="en"><b>Paper-form extractor</b>: turns photos of paper forms into Excel with the Gemini API.</span></li>
+  </ul>
+  <div class="stack">TypeScript · React · Node · SheetJS · Gemini API</div>
+  <div class="videos">
+    <figure><video controls preload="none" poster="video/auditoria-fiados.jpg" src="video/auditoria-fiados.mp4"></video><figcaption><span lang="es">Cómo calcula los intereses la auditoría de fiados (2:52)</span><span lang="en">How the credit audit computes interest (2:52, in Spanish)</span></figcaption></figure>
+    <figure><video controls preload="none" poster="video/control-de-giro.jpg" src="video/control-de-giro.mp4"></video><figcaption><span lang="es">Cómo controla el giro, cuándo avisa y cuándo cobra (1:49)</span><span lang="en">How the credit-limit control warns and charges (1:49, in Spanish)</span></figcaption></figure>
+  </div>
+  <a class="enlace" href="https://igmansilla.github.io/planillas-extractor/"><span lang="es">Probar el extractor de planillas →</span><span lang="en">Try the paper-form extractor →</span></a>
+</section>
+
+<footer><span lang="es">Ignacio Mansilla · Buenos Aires, Argentina</span><span lang="en">Ignacio Mansilla · Buenos Aires, Argentina</span></footer>
+</div>
+<script>
+function cambiar(en){if(en===undefined)en=!document.body.classList.contains('en');document.body.classList.toggle('en',en);document.documentElement.lang=en?'en':'es';history.replaceState(null,'',en?'#en':location.pathname)}
+if(location.hash==='#en')cambiar(true)
+</script>
+</body>
+</html>
